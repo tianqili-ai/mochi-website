@@ -65,8 +65,8 @@ export default function App() {
   const navItems = [["事業内容", "services"], ["実績", "stats"], ["代表挨拶", "message"], ["会社概要", "company"], ["お問い合わせ", "contact"]];
 
   return (
-    <div style={{ fontFamily: "'Noto Serif JP', 'Cormorant Garamond', serif", background: C.bg, color: C.text, minHeight: "100vh", overflowX: "hidden" }}>
-      <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+    <div style={{ fontFamily: "'Noto Sans JP', sans-serif", background: C.bg, color: C.text, minHeight: "100vh", overflowX: "hidden" }}>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
 
       <style>{`
         *{margin:0;padding:0;box-sizing:border-box}
@@ -90,14 +90,14 @@ export default function App() {
         .btn-outline{
           display:inline-flex;align-items:center;gap:10px;padding:16px 42px;
           border:1px solid ${C.gold}88;color:${C.gold};background:transparent;
-          font-family:'Noto Serif JP',serif;font-size:12px;letter-spacing:3px;
+          font-family:'Noto Sans JP',sans-serif;font-size:12px;letter-spacing:3px;
           cursor:pointer;transition:all .5s cubic-bezier(.16,1,.3,1);text-transform:uppercase;
         }
         .btn-outline:hover{background:${C.gold};color:${C.bg};border-color:${C.gold};transform:translateY(-2px);box-shadow:0 12px 36px ${C.gold}30}
         .btn-filled{
           display:inline-flex;align-items:center;gap:10px;padding:18px 50px;
           border:none;background:linear-gradient(135deg,${C.gold},${C.goldLight});color:${C.bg};
-          font-family:'Noto Serif JP',serif;font-size:12px;letter-spacing:3px;font-weight:600;
+          font-family:'Noto Sans JP',sans-serif;font-size:12px;letter-spacing:3px;font-weight:600;
           cursor:pointer;transition:all .5s cubic-bezier(.16,1,.3,1);text-transform:uppercase;
         }
         .btn-filled:hover{transform:translateY(-3px);box-shadow:0 16px 48px ${C.gold}40}
@@ -112,7 +112,7 @@ export default function App() {
         .svc-card:hover::after{transform:scaleX(1)}
 
         .label{font-size:10px;letter-spacing:5px;text-transform:uppercase;color:${C.gold};margin-bottom:20px;font-weight:400}
-        .title{font-family:'DM Serif Display','Cormorant Garamond',serif;font-size:clamp(28px,4.2vw,48px);font-weight:400;line-height:1.25;color:${C.text}}
+        .title{font-family:'Noto Sans JP',sans-serif;font-size:clamp(28px,4.2vw,48px);font-weight:700;line-height:1.25;color:${C.text}}
 
         @media(max-width:768px){
           .hero-title{font-size:30px!important}
@@ -145,7 +145,7 @@ export default function App() {
               <Waves size={16} color={C.gold} strokeWidth={1.5} />
             </div>
             <div>
-              <span style={{ fontFamily: "'DM Serif Display'", fontSize: 19, letterSpacing: 2, color: C.text, display: "block", lineHeight: 1 }}>MOCHI</span>
+              <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 19, letterSpacing: 2, fontWeight: 600, color: C.text, display: "block", lineHeight: 1 }}>MOCHI</span>
               <span style={{ fontSize: 7, letterSpacing: 4, color: C.goldDim, textTransform: "uppercase" }}>Real Estate</span>
             </div>
           </div>
@@ -203,8 +203,8 @@ export default function App() {
           </FadeIn>
           <FadeIn delay={0.45}>
             <h1 className="hero-title" style={{
-              fontFamily: "'DM Serif Display','Cormorant Garamond',serif",
-              fontSize: "clamp(34px,6.5vw,72px)", fontWeight: 400, lineHeight: 1.15, color: C.text, marginBottom: 32,
+              fontFamily: "'Noto Sans JP',sans-serif",
+              fontSize: "clamp(34px,6.5vw,72px)", fontWeight: 700, lineHeight: 1.15, color: C.text, marginBottom: 32,
             }}>
               湾岸の眺望を、<br />
               <span style={{ fontStyle: "italic", color: C.gold }}>資産に変える。</span>
@@ -252,7 +252,7 @@ export default function App() {
                     <s.icon size={20} color={C.gold} strokeWidth={1.2} />
                   </div>
                   <p style={{ fontSize: 9, letterSpacing: 4, textTransform: "uppercase", color: C.goldDim, marginBottom: 10, fontWeight: 400 }}>{s.sub}</p>
-                  <h3 style={{ fontFamily: "'Noto Serif JP'", fontSize: 20, fontWeight: 500, color: C.text, marginBottom: 20, lineHeight: 1.5 }}>{s.title}</h3>
+                  <h3 style={{ fontFamily: "'Noto Sans JP', sans-serif", fontSize: 20, fontWeight: 700, color: C.text, marginBottom: 20, lineHeight: 1.5 }}>{s.title}</h3>
                   <p style={{ fontSize: 13.5, lineHeight: 1.95, color: C.textMuted, fontWeight: 300 }}>{s.desc}</p>
                 </div>
               </FadeIn>
@@ -279,7 +279,7 @@ export default function App() {
             ].map((s, i) => (
               <FadeIn key={i} delay={i * .1}>
                 <div style={{ textAlign: "center", padding: "40px 20px", background: C.bg }}>
-                  <div style={{ fontFamily: "'Cormorant Garamond',serif", fontSize: "clamp(36px,5vw,54px)", fontWeight: 300, color: C.gold, marginBottom: 14, lineHeight: 1 }}>
+                  <div style={{ fontFamily: "'Inter',sans-serif", fontSize: "clamp(36px,5vw,54px)", fontWeight: 300, color: C.gold, marginBottom: 14, lineHeight: 1 }}>
                     <CountUp end={s.num} suffix={s.suffix} />
                   </div>
                   <p style={{ fontSize: 11, letterSpacing: 1.5, color: C.textDim, fontWeight: 300 }}>{s.label}</p>
@@ -342,7 +342,7 @@ export default function App() {
                   </p>
                   <div>
                     <p style={{ fontSize: 10, letterSpacing: 4, color: C.gold, marginBottom: 10 }}>代表取締役</p>
-                    <p style={{ fontFamily: "'Noto Serif JP'", fontSize: 24, fontWeight: 500, color: C.text, letterSpacing: 4 }}>張　詩研</p>
+                    <p style={{ fontFamily: "'Noto Sans JP', sans-serif", fontSize: 24, fontWeight: 500, color: C.text, letterSpacing: 4 }}>張　詩研</p>
                   </div>
                 </div>
               </div>
@@ -410,7 +410,7 @@ export default function App() {
                 </div>
                 <div style={{ textAlign: "left" }}>
                   <p style={{ fontSize: 9, letterSpacing: 3, color: C.textDim, marginBottom: 4 }}>TEL</p>
-                  <p style={{ fontFamily: "'Cormorant Garamond'", fontSize: 22, color: C.text, letterSpacing: 2, fontWeight: 400 }}>050-6860-7179</p>
+                  <p style={{ fontFamily: "'Inter', sans-serif", fontSize: 22, color: C.text, letterSpacing: 2, fontWeight: 400 }}>050-6860-7179</p>
                 </div>
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
@@ -449,7 +449,7 @@ export default function App() {
                 <Waves size={13} color={C.gold} strokeWidth={1.5} />
               </div>
               <div>
-                <span style={{ fontFamily: "'DM Serif Display'", fontSize: 15, letterSpacing: 2, color: "#888", display: "block", lineHeight: 1 }}>MOCHI</span>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 15, letterSpacing: 2, fontWeight: 600, color: "#888", display: "block", lineHeight: 1 }}>MOCHI</span>
                 <span style={{ fontSize: 6.5, letterSpacing: 3, color: C.goldDim }}>REAL ESTATE</span>
               </div>
             </div>
