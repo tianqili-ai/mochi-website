@@ -105,7 +105,7 @@ export default function App() {
         .svc-card{
           padding:52px 40px;background:linear-gradient(165deg,${C.card},${C.bgAlt});
           border:1px solid ${C.border};transition:all .6s cubic-bezier(.16,1,.3,1);
-          cursor:default;position:relative;overflow:hidden;
+          cursor:default;position:relative;overflow:hidden;height:100%;display:flex;flex-direction:column;
         }
         .svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,${C.gold}00,${C.gold},${C.gold}00);transform:scaleX(0);transition:transform .6s cubic-bezier(.16,1,.3,1)}
         .svc-card:hover{border-color:${C.gold}30;transform:translateY(-8px);box-shadow:0 24px 60px rgba(0,0,0,.5)}
@@ -124,6 +124,7 @@ export default function App() {
           .msg-sidebar{display:none!important}
         }
         @media(min-width:769px){.nav-mobile-btn{display:none!important}}
+        .h-full{height:100%}
       `}</style>
 
       {/* ══════════ NAV ══════════ */}
@@ -246,7 +247,7 @@ export default function App() {
               { icon: Home, title: "売買仲介", sub: "Brokerage", desc: "売主様・買主様双方の利益を最大化する仲介サービス。湾岸エリアの相場観と豊富なネットワークで、最適なマッチングを実現します。" },
               { icon: TrendingUp, title: "資産コンサルティング", sub: "Asset Consulting", desc: "投資用タワーマンションの購入戦略から出口戦略まで。ポートフォリオ全体を見据えた資産運用アドバイスを提供いたします。" },
             ].map((s, i) => (
-              <FadeIn key={i} delay={i * .12}>
+              <FadeIn key={i} delay={i * .12} className="h-full">
                 <div className="svc-card">
                   <div style={{ width: 48, height: 48, borderRadius: "50%", border: `1px solid ${C.gold}30`, display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 28, background: `${C.gold}08` }}>
                     <s.icon size={20} color={C.gold} strokeWidth={1.2} />
